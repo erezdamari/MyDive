@@ -1,0 +1,6 @@
+@Bagira.SimTraining.Api_HostAddress = http://localhost:5063
+
+GET {{Bagira.SimTraining.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
